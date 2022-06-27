@@ -16,8 +16,8 @@
 ![class](https://user-images.githubusercontent.com/77545533/175646214-a0b8a7f6-85e2-4058-aff2-f390ba7e27d3.png)
 ## Диаграмма компонентов
 ![ДКМПНТ drawio](https://user-images.githubusercontent.com/77545533/175649949-04e1cac0-820f-4bd7-a71b-e196761a42f1.jpg)
-## Диаграмма последовательность
-[ДАННЫЕ УДАЛЕНЫ]
+## Диаграмма последовательности
+![image](https://user-images.githubusercontent.com/77545533/175885338-c940a36a-a241-471c-8349-6e89fda3ba87.png)
 # Интеграции
 Для реализации работы данного приложения в него были интегрированы следующие зависимости:
 ### Spring framework ![spring](https://user-images.githubusercontent.com/77545533/175876974-43e09bc4-9f71-4f27-9ca5-5b47aed8f9fa.png)
