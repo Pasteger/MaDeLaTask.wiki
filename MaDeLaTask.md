@@ -1,4 +1,3 @@
-![image](https://user-images.githubusercontent.com/77545533/176273418-e3d578d4-ce8a-4a3c-bb24-f7ddffe6135c.png)
 # Описание ![](https://user-images.githubusercontent.com/77545533/176267434-9f73183c-6d05-458a-8ff7-032a066bf69c.png)
 
 ![](https://user-images.githubusercontent.com/77545533/176271806-5761f023-1355-4424-ae64-b69d7f834f3d.png)
