@@ -9,9 +9,10 @@
 * Поступающие запросы должны быть типа get или post
 * Все описанные возвращаемые типы данных должны находиться в параметре data. В случае ошибки должен возвращаться параметр error.
 # Задание ![pngegg](https://user-images.githubusercontent.com/77545533/176268879-7b341607-951a-42b8-920a-6a0791cb7b28.png)
-Все приходящие запросы и ответы на них описаны 
-[здесь](https://github.com/Pasteger/MaDeLaTask/files/8979901/API.pdf)
-# Диаграммы
+Все приходящие запросы и ответы на них описаны [здесь](https://github.com/Pasteger/MaDeLaTask/files/8979901/API.pdf)
+
+![image](https://user-images.githubusercontent.com/77545533/176269317-5b569a08-2b61-49d9-bab3-2a0813b057f9.png)
+# Диаграммы ![pngwing com (2)](https://user-images.githubusercontent.com/77545533/176269814-887c27bc-2771-4cf2-aa51-d48974e69572.png)
 ## Диаграмма вариантов использования
 ![](https://user-images.githubusercontent.com/77545533/175650168-e7807a55-5f19-41ec-91cc-13a5d27f72e4.jpg)
 ## Диаграмма классов
@@ -20,12 +21,17 @@
 ![](https://user-images.githubusercontent.com/77545533/175649949-04e1cac0-820f-4bd7-a71b-e196761a42f1.jpg)
 ## Диаграмма последовательности
 ![](https://user-images.githubusercontent.com/77545533/175885338-c940a36a-a241-471c-8349-6e89fda3ba87.png)
-# Интеграции
+# Интеграции ![distributed](https://user-images.githubusercontent.com/77545533/176270220-c1969c17-d38c-4b72-ae9d-9d70a7e54e2b.png)
 Для реализации работы данного приложения в него были интегрированы следующие зависимости:
 ### Spring framework ![spring](https://user-images.githubusercontent.com/77545533/175876974-43e09bc4-9f71-4f27-9ca5-5b47aed8f9fa.png)
 Spring упрощает работу с классами и связями между ними. Spring data, являясь частью Spring, взаимодействует с ним и с базой данных, обрабатывая и передавая запросы в БД и возвращая полученные значения из неё.
+
+![image](https://user-images.githubusercontent.com/77545533/176270382-51e7b95f-c7c3-4ba3-aed9-60f731677468.png)
+
 ### PostgreSQL ![PostgreSQL logo](https://user-images.githubusercontent.com/77545533/175878008-f9ad3466-aff2-4659-9f01-4958d7b49d8e.png)
 PostgreSQL - свободная объектно-реляционная система управления базами данных. Работает быстрее аналогов от Oracle.
+
+![image](https://user-images.githubusercontent.com/77545533/176270472-6ea4f549-a405-47c5-bcd7-2c66f9355d78.png)
 
 ### Сборка приложения и интеграция зависимостей осуществлялись сборщиком maven ![800px-Apache_Feather_Logo svg](https://user-images.githubusercontent.com/77545533/175880063-a1b03649-95c5-428c-9026-b54f9178525e.png)
 
