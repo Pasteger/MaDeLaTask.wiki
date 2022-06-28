@@ -39,7 +39,7 @@ PostgreSQL - свободная объектно-реляционная сист
 
 ### Сборка приложения и интеграция зависимостей осуществлялись сборщиком maven ![800px-Apache_Feather_Logo svg](https://user-images.githubusercontent.com/77545533/175880063-a1b03649-95c5-428c-9026-b54f9178525e.png)
 
-Файл интеграции зависимостей (pom.xml)
+Файл интеграции зависимостей (pom.xml) 
 
 ![image](https://user-images.githubusercontent.com/77545533/175878978-903ca424-1749-48df-b055-dd81f9459a43.png)
 # Интеграционное тестирование
