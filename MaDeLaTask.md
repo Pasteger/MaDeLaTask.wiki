@@ -1,6 +1,9 @@
 # Описание ![](https://user-images.githubusercontent.com/77545533/176267434-9f73183c-6d05-458a-8ff7-032a066bf69c.png)
 
+![](https://user-images.githubusercontent.com/77545533/176271806-5761f023-1355-4424-ae64-b69d7f834f3d.png)
 Приложение представляет собой серверную часть сайта или приложения, работающего с http-запросами. Приложение принимает http-запросы с форматом тела json, обрабатывает их и отправляет http-ответ с тем же форматом тела. Программа реализует работу с организациями, офисами и пользователями.
+![](https://user-images.githubusercontent.com/77545533/176271768-a5d4012f-db09-4b8e-b7b8-33f4022f0937.png)
+
 # Функциональные требования ![](https://user-images.githubusercontent.com/77545533/176267780-dd639b8b-aab9-45a2-9c55-9a98097b4688.png)
 * Приложение должно работать с http-запросами
     + Приложение должно принимать поступающие http-запросы для дальнейшей обработки
@@ -9,9 +12,10 @@
 * Поступающие запросы должны быть типа get или post
 * Все описанные возвращаемые типы данных должны находиться в параметре data. В случае ошибки должен возвращаться параметр error.
 # Задание ![pngegg](https://user-images.githubusercontent.com/77545533/176268879-7b341607-951a-42b8-920a-6a0791cb7b28.png)
-Все приходящие запросы и ответы на них описаны [здесь](https://github.com/Pasteger/MaDeLaTask/files/8979901/API.pdf)
+Все приходящие запросы и ответы на них описаны здесь:
 
-![image](https://user-images.githubusercontent.com/77545533/176269317-5b569a08-2b61-49d9-bab3-2a0813b057f9.png)
+[![image](https://user-images.githubusercontent.com/77545533/176269317-5b569a08-2b61-49d9-bab3-2a0813b057f9.png)](https://github.com/Pasteger/MaDeLaTask/files/8979901/API.pdf)
+
 # Диаграммы ![pngwing com (2)](https://user-images.githubusercontent.com/77545533/176269814-887c27bc-2771-4cf2-aa51-d48974e69572.png)
 ## Диаграмма вариантов использования
 ![](https://user-images.githubusercontent.com/77545533/175650168-e7807a55-5f19-41ec-91cc-13a5d27f72e4.jpg)
